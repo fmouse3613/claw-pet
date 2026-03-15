@@ -1,20 +1,38 @@
 # Claw Pet
 
-A standalone companion project for turning an OpenClaw Agent into an interactive pet-like desktop character.
+`Claw Pet` is a separate game-oriented project for turning OpenClaw Agents into interactive pet companions.
 
-## Current Demo
+This repo is intentionally different from `Claw Home`:
 
-This first version is a lightweight visual prototype that explores:
+- `Claw Home` is a desktop control center
+- `Claw Pet` explores the direction of a networked 3D-ish pet game
 
-- a playful 3D-ish room scene
-- an interactive pet avatar
-- agent connection entry points
-- state-driven animation changes
-- future direction for a full 3D companion product
+## Demo Goal
+
+This first demo is not just a UI mock.
+It tries to answer a more important question:
+
+> If an Agent became a pet character in a small online world, would it feel like a game instead of a dashboard?
+
+## Current Demo Includes
+
+- a room-like game scene
+- a controllable pet character
+- simulated remote pet / remote agent presence
+- state-driven motion and mood switching
+- interaction through movement, click, and space key
+- an event log that feels closer to a game world than a settings panel
+
+## Controls
+
+- `WASD` / arrow keys: move
+- `Space`: trigger an interaction line
+- click the pet: direct interaction
+- click the right-side state buttons: simulate agent state changes
 
 ## Run Locally
 
-Because this is a static prototype, you can open it directly in a browser:
+Open directly:
 
 ```bash
 open index.html
@@ -34,13 +52,13 @@ http://127.0.0.1:4173
 
 ## Product Direction
 
-Long term, this project can grow toward:
+Potential future phases:
 
-- real 3D model rendering
-- remote Agent pairing
-- desktop floating companion mode
-- click-to-chat and click-to-task interaction
-- shared / remote Agent companion experiences
+1. replace the fake 3D room with real Three.js or Unity scenes
+2. connect to real local / remote OpenClaw Agent status
+3. add pairing and multiplayer pet presence
+4. support click-to-chat, click-to-task, and room visits
+5. grow into a real companion game with progression and decoration
 
 ## Author
 
